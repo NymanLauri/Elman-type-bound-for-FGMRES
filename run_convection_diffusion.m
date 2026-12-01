@@ -46,5 +46,5 @@ end
 handles(4) = plot(ax,nan,nan,'k--','LineWidth',1.5);
 key = legend(ax,handles,{'Exact reference','\epsilon = 0.01', ...
     '\epsilon = 0.03','Geometric bounds'},'NumColumns',2, ...
-    'Box','off','TextColor','k');
+    'Box','off');
 key.Layout.Tile = 'south';

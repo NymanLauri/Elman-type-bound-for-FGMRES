@@ -43,5 +43,5 @@ end
 handles(3) = plot(ax1,nan,nan,'k-','LineWidth',1.5);
 handles(4) = plot(ax1,nan,nan,'k--','LineWidth',1.5);
 key = legend(ax1,handles,[labels,{'Residual','Bound'}], ...
-    'NumColumns',2,'Box','off','TextColor','k');
+    'NumColumns',2,'Box','off');
 key.Layout.Tile = 'south';
