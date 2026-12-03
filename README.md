@@ -14,4 +14,5 @@ The scripts can also be run separately:
 | --- | --- |
 | `run_bounds.m` | Figures 3.1 and 3.2: admissible inner tolerances and guaranteed contraction factors |
 | `run_convection_diffusion.m` | Figure 4.1: convection-diffusion problems with two convection strengths |
-| `run_relaxation.m` | Figure 5.1: constant and relaxing inner tolerances |
+| `run_bndcompare.m` | Figure 5.1: comparison of predicted convergence factors when M = A |
+| `run_relaxation.m` | Figure 5.2: constant and relaxing inner tolerances |

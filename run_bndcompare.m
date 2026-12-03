@@ -1,3 +1,5 @@
+%Comparing predicted convergence factors when M=A, Figure 5.1
+
 height = 2/3;
 
 set(0,...

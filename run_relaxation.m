@@ -1,4 +1,4 @@
-% Constant and relaxing inner tolerances, Figure 5.1
+% Constant and relaxing inner tolerances, Figure 5.2
 
 [A,M,b,factor,gamma,rho_B] = convection_diffusion_problem(1e-3);
 epsilon = 0.01;
