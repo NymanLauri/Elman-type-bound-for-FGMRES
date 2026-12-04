@@ -1,6 +1,6 @@
 # Elman-type bound for FGMRES
 
-This repository contains MATLAB code for reproducing the figures and numerical results of the accompanying paper. The code has been tested with MATLAB R2025b.
+This repository contains MATLAB code for reproducing the figures and numerical results of the accompanying paper (https://arxiv.org/abs/2612.06045). The code has been tested with MATLAB R2025b.
 
 From this folder, run
 
